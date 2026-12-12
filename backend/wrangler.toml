@@ -1,0 +1,10 @@
+name = "bioetf159502-api"
+main = "src/index.js"
+compatibility_date = "2026-12-13"
+
+[[kv_namespaces]]
+binding = "SNAPSHOTS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = ["* * * * *"]
